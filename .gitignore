@@ -1,0 +1,12 @@
+# Dataset (Pesado demais para o Git)
+olist_order_reviews_dataset.csv
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Streamlit e SO
+.streamlit/
+.DS_Store

@@ -1,3 +1,6 @@
+# monitor-sentimento-nlp
+Dashboard interativo de análise de sentimento para e-commerce utilizando Python, NLP (spaCy) e Streamlit
+
 #  E-commerce Sentiment Monitor (NLP)
 
 Este projeto utiliza **Processamento de Linguagem Natural (NLP)** para analisar o sentimento de clientes de e-commerce brasileiros. Desenvolvido como uma Prova de Conceito (POC) aplicável a negócios locais.

@@ -16,7 +16,7 @@ Este projeto utiliza **Processamento de Linguagem Natural (NLP)** para analisar 
 1. Clone o repositório: `git clone https://github.com/leoSinhorine/Monitor_Inteligente_de_Sentimento`
 2. Instale as dependências: `pip install -r requirements.txt`
 3. Baixe o dataset da Olist no Kaggle e coloque na pasta raiz.
-4. Execute o app: `streamlit run app.py`
+4. Execute o app: `python -m streamlit run app.py`
 
 ##  Conceitos Aplicados
 * Remoção de Stopwords e pontuação.

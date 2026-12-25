@@ -19,6 +19,7 @@ Este projeto utiliza **Processamento de Linguagem Natural (NLP)** para analisar 
 4. Execute o app: `python -m streamlit run app.py`
 
 ##  Conceitos Aplicados
-* Remoção de Stopwords e pontuação.
-* Análise de Sentimento baseada em score e léxico.
+* Remoção de stopwords e pontuação.
+* Sentimento definido pela nota do cliente: 4 e 5 positivo, 3 neutro, 1 e 2 negativo.
+* Termos mais citados nos 40.977 comentários, filtrados com o tokenizador e as stopwords do spaCy.
 * Visualização de dados para tomada de decisão de negócio.

@@ -1,7 +1,6 @@
-streamlit
+streamlit>=1.52
 pandas
-plotly
+plotly>=6
 wordcloud
-matplotlib
 spacy
 https://github.com/explosion/spacy-models/releases/download/pt_core_news_sm-3.7.0/pt_core_news_sm-3.7.0-py3-none-any.whl

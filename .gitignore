@@ -8,5 +8,5 @@ __pycache__/
 venv/
 
 # Streamlit e SO
-.streamlit/
+.streamlit/secrets.toml
 .DS_Store
